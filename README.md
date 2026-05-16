@@ -117,6 +117,15 @@ Se você estiver usando Vercel, é obrigatório definir estas variáveis de ambi
 
 O erro `DATABASE_URL is not set` acontece porque o Vercel não encontrou a variável `DATABASE_URL` no ambiente de produção.
 
+No Vercel, você deve adicionar essa variável em `Settings > Environment Variables` para os ambientes:
+- `Production`
+- `Preview`
+- `Development` (opcional, se usar deploy preview)
+
+Também é importante lembrar:
+- o arquivo `.env` **não é enviado** para o Vercel
+- a variável deve estar presente tanto no build quanto no runtime
+
 ### Deploy automático com GitHub Actions
 
 O workflow em `.github/workflows/vercel-deploy.yml` faz deploy automático para o Vercel quando há push na branch `master`.
