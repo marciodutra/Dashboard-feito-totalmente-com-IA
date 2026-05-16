@@ -1,4 +1,5 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+Base fullstack com Next.js, JWT e PostgreSQL.
+API REST, autenticação segura com cookies httpOnly e painel administrativo pronto para evoluir.
 
 ## Getting Started
 
